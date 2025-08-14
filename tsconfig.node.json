@@ -3,7 +3,5 @@
   "compilerOptions": {
     "types": ["node"]
   },
-  "files": [
-    "./scripts/**/*"
-  ]
+  "files": ["./scripts/**/*"]
 }

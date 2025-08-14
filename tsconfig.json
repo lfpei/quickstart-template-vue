@@ -13,7 +13,7 @@
     "noImplicitAny": true,
     "strictNullChecks": true,
     "strictFunctionTypes": true,
-    "strictBindCallApply": true, 
+    "strictBindCallApply": true,
 
     /*模块解析*/
     "moduleResolution": "bundler",
