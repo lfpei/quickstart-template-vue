@@ -1,8 +1,8 @@
-import tseslint from "typescript-eslint";
-import globals from "globals";
-import eslint from "@eslint/js";
-import eslintConfigPrettier from "eslint-config-prettier";
-import vuePlugins from "eslint-plugin-vue";
+import tseslint from "typescript-eslint"
+import globals from "globals"
+import eslint from "@eslint/js"
+import eslintConfigPrettier from "eslint-config-prettier"
+import vuePlugins from "eslint-plugin-vue"
 export default tseslint.config(
   {
     ignores: ["dist", "node_modules", "**/*.d.ts"],
@@ -153,4 +153,4 @@ export default tseslint.config(
       "space-in-parens": ["error", "never"],
     },
   },
-);
+)

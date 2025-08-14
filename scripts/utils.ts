@@ -21,7 +21,7 @@ const colors = {
   bgBlue: "\x1b[44m",
   bgMagenta: "\x1b[45m",
   bgCyan: "\x1b[46m",
-};
+}
 
 // 颜色工具函数
 export const colorize = {
@@ -38,4 +38,4 @@ export const colorize = {
     `${colors.magenta}${colors.bright}${text}${colors.reset}`,
   dim: (text: string) => `${colors.gray}${text}${colors.reset}`,
   bold: (text: string) => `${colors.bright}${text}${colors.reset}`,
-};
+}
