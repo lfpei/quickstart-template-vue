@@ -151,7 +151,7 @@ async function main() {
       // 校验通过
       console.log(colorize.success("✅ Commit message 校验通过"));
       process.exit(0);
-    } catch (error) {
+    } catch (error: any) {
       // 校验失败，展示错误信息
       console.log("");
       console.log(colorize.error("🚨 Commit Message 校验失败"));
@@ -168,7 +168,7 @@ async function main() {
 
       process.exit(1);
     }
-  } catch (error) {
+  } catch (error: any) {
     console.error(colorize.error("❌ 读取提交信息失败:"), error.message);
     process.exit(1);
   }
