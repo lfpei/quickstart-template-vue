@@ -3,7 +3,6 @@
   "compilerOptions": {
     "module": "esnext",
     "target": "esnext",
-    "lib": ["esnext"],
     "allowJs": false,
     "noEmit": true,
 
@@ -23,6 +22,14 @@
     "resolveJsonModule": true,
     "skipLibCheck": true
   },
-  "include": ["src/**/*", "global.d.ts"],
-  "exclude": ["node_modules"]
+  "include": ["global.d.ts"],
+  "exclude": ["node_modules"],
+  "references": [
+    {
+      "path": "./tsconfig.app.json"
+    },
+    {
+      "path": "./tsconfig.node.json"
+    }
+  ]
 }

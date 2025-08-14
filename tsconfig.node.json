@@ -1,7 +1,10 @@
 {
   "extends": "./tsconfig.json",
   "compilerOptions": {
-    "types": ["node"]
+    "types": ["node"],
+    "lib": ["ES2020"],
+    "composite": true,
+    "noEmit": false
   },
-  "files": ["./scripts/**/*"]
+  "include": ["scripts/**/*"]
 }
