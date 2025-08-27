@@ -35,9 +35,7 @@ function showCommitHelp() {
     console.log(`   ${colorize.highlight(type.padEnd(10))} - ${desc}`);
   });
   console.log('');
-  console.log(
-    colorize.tip('🔹 scope: 影响范围 (可选)，如: feat(auth): 添加登录功能'),
-  );
+  console.log(colorize.tip('🔹 scope: 影响范围 (可选)，如: feat(auth): 添加登录功能'));
   console.log(colorize.tip('🔹 subject: 简短描述，建议不超过72个字符'));
   console.log('');
   console.log(colorize.success('✅ 正确示例:'));
@@ -53,37 +51,25 @@ function showCommitHelp() {
 }
 
 function analyzeCommitError(commitMsg: string, errorOutput: string) {
-  console.log(
-    `${colorize.info('📝 您的提交信息:')} ${colorize.highlight(`"${commitMsg}"`)}`,
-  );
-  console.log(
-    `${colorize.info('🔍 错误信息:')} ${colorize.dim(`"${errorOutput}"`)}`,
-  );
+  console.log(`${colorize.info('📝 您的提交信息:')} ${colorize.highlight(`"${commitMsg}"`)}`);
+  console.log(`${colorize.info('🔍 错误信息:')} ${colorize.dim(`"${errorOutput}"`)}`);
   console.log('');
   const suggestions: string[] = [];
 
   if (!commitMsg.includes(':')) {
-    suggestions.push(
-      colorize.error('❌ 缺少冒号 (:)，格式应为 type: description'),
-    );
+    suggestions.push(colorize.error('❌ 缺少冒号 (:)，格式应为 type: description'));
   }
 
   const typeMatch = commitMsg.match(/^([a-zA-Z]+)/);
   if (typeMatch) {
     const type = typeMatch[1].toLowerCase();
     if (!Object.keys(COMMIT_TYPES).includes(type)) {
-      suggestions.push(
-        colorize.error(`❌ 未知的提交类型 "${typeMatch[1]}"，请使用支持的类型`),
-      );
+      suggestions.push(colorize.error(`❌ 未知的提交类型 "${typeMatch[1]}"，请使用支持的类型`));
     } else if (typeMatch[1] !== type) {
-      suggestions.push(
-        colorize.error(`❌ 提交类型应为小写，建议改为 "${type}"`),
-      );
+      suggestions.push(colorize.error(`❌ 提交类型应为小写，建议改为 "${type}"`));
     }
   } else {
-    suggestions.push(
-      colorize.error('❌ 缺少提交类型，应以类型开头，如: feat:, fix: 等'),
-    );
+    suggestions.push(colorize.error('❌ 缺少提交类型，应以类型开头，如: feat:, fix: 等'));
   }
 
   if (commitMsg.endsWith('.')) {
@@ -91,18 +77,14 @@ function analyzeCommitError(commitMsg: string, errorOutput: string) {
   }
 
   if (commitMsg.length > 100) {
-    suggestions.push(
-      colorize.error('❌ 提交信息过长，建议控制在100个字符以内'),
-    );
+    suggestions.push(colorize.error('❌ 提交信息过长，建议控制在100个字符以内'));
   }
 
   const colonIndex = commitMsg.indexOf(':');
   if (colonIndex > 0) {
     const subject = commitMsg.substring(colonIndex + 1).trim();
     if (!subject) {
-      suggestions.push(
-        colorize.error('❌ 缺少提交描述，冒号后需要添加简短的变更说明'),
-      );
+      suggestions.push(colorize.error('❌ 缺少提交描述，冒号后需要添加简短的变更说明'));
     }
   }
 
@@ -161,9 +143,7 @@ async function main() {
       showCommitHelp();
 
       console.log('');
-      console.log(
-        colorize.tip('💡 提示: 您可以使用 git commit --amend 来修改提交信息'),
-      );
+      console.log(colorize.tip('💡 提示: 您可以使用 git commit --amend 来修改提交信息'));
       console.log(colorize.dim(''.padEnd(50, '=')));
 
       process.exit(1);

@@ -5,6 +5,8 @@ import vueParser from 'vue-eslint-parser';
 import tseslint from 'typescript-eslint';
 import ImportPlugin from 'eslint-plugin-import';
 import type { TSESLint } from '@typescript-eslint/utils';
+import stylistic from '@stylistic/eslint-plugin';
+
 const tencentConfig = tencentEslintConfig({
   tsconfigRootDir: __dirname,
   project: ['./tsconfig.json', './tsconfig.node.json', './tsconfig.app.json'],
@@ -20,6 +22,7 @@ const rules = tencentConfig
 export default [
   ...tencentConfig,
   ...vuePlugins.configs['flat/recommended'],
+  stylistic.configs.recommended,
   {
     files: ['**/*.vue'],
     languageOptions: {
@@ -37,4 +40,9 @@ export default [
       ...rules,
     },
   },
+  stylistic.configs.customize({
+    indent: 2,
+    semi: true,
+    braceStyle: '1tbs',
+  }),
 ];
