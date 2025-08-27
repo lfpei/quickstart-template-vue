@@ -1,11 +1,9 @@
 {
-  // Visit https://aka.ms/tsconfig to read more about this file
   "compilerOptions": {
     "module": "esnext",
     "target": "esnext",
     "allowJs": false,
     "noEmit": true,
-
     "strict": true,
     "noUnusedLocals": true,
     "noUnusedParameters": true,
@@ -13,8 +11,6 @@
     "strictNullChecks": true,
     "strictFunctionTypes": true,
     "strictBindCallApply": true,
-
-    /*模块解析*/
     "moduleResolution": "bundler",
     "isolatedModules": true,
     "allowSyntheticDefaultImports": true,
@@ -23,7 +19,7 @@
     "skipLibCheck": true
   },
   "include": ["global.d.ts"],
-  "exclude": ["node_modules"],
+  "exclude": ["node_modules", "**/node_modules/*"],
   "references": [
     {
       "path": "./tsconfig.app.json"

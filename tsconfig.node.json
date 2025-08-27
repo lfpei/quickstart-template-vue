@@ -2,9 +2,9 @@
   "extends": "./tsconfig.json",
   "compilerOptions": {
     "types": ["node"],
-    "lib": ["ES2020"],
+    "lib": ["ESNext"],
     "composite": true,
     "noEmit": false
   },
-  "include": ["scripts/**/*"]
+  "include": ["scripts/**/*", "eslint.config.ts"]
 }

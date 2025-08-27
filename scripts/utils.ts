@@ -25,17 +25,12 @@ const colors = {
 
 // 颜色工具函数
 export const colorize = {
-  error: (text: string) =>
-    `${colors.red}${colors.bright}${text}${colors.reset}`,
-  success: (text: string) =>
-    `${colors.green}${colors.bright}${text}${colors.reset}`,
-  warning: (text: string) =>
-    `${colors.yellow}${colors.bright}${text}${colors.reset}`,
-  info: (text: string) =>
-    `${colors.blue}${colors.bright}${text}${colors.reset}`,
+  error: (text: string) => `${colors.red}${colors.bright}${text}${colors.reset}`,
+  success: (text: string) => `${colors.green}${colors.bright}${text}${colors.reset}`,
+  warning: (text: string) => `${colors.yellow}${colors.bright}${text}${colors.reset}`,
+  info: (text: string) => `${colors.blue}${colors.bright}${text}${colors.reset}`,
   tip: (text: string) => `${colors.cyan}${colors.bright}${text}${colors.reset}`,
-  highlight: (text: string) =>
-    `${colors.magenta}${colors.bright}${text}${colors.reset}`,
+  highlight: (text: string) => `${colors.magenta}${colors.bright}${text}${colors.reset}`,
   dim: (text: string) => `${colors.gray}${text}${colors.reset}`,
   bold: (text: string) => `${colors.bright}${text}${colors.reset}`,
 };
