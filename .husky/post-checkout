@@ -30,7 +30,7 @@ if [ "$3" = "1" ]; then
     # - hotfix/xxx
     # - release/xxx
     
-    valid_pattern="^(feature|bugfix|hotfix|release)\/[a-zA-Z0-9-]+$|^release$|^master$|^develop$"
+    valid_pattern="^(feature|bugfix|hotfix|release)\/[a-zA-Z0-9-]+$|^release$|^master$|^dev$"
     
     # 检查分支名是否符合规范
     if echo "$current_branch" | grep -qE "$valid_pattern"; then
@@ -45,7 +45,7 @@ if [ "$3" = "1" ]; then
       echo "  • bugfix/问题描述   (如: bugfix/login-error)"
       echo "  • hotfix/紧急修复   (如: hotfix/security-patch)"
       echo "  • release/版本号    (如: release/v1.2.0)"
-      echo "  • 分支名称请使用小写字母、数字、连字符(-) 和下划线(_)' \033[0m"
+      echo "  • 分支名称请使用小写字母、数字、连字符(-)' \033[0m"
       echo ""
       
       # 切回原来的分支并删除不合法的分支
