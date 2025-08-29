@@ -4,8 +4,8 @@
 
 作家助手前端项目
 
-release: 线上环境
-dev: 测试环境
+release: 线上环境分支
+dev: 测试环境分支
 
 ## 环境依赖
 
@@ -36,3 +36,4 @@ dev: 测试环境
 
 代码未自动进行格式化时，关注下方格式化是否有相关报错
 ![alt text](./docs/images/image-lint.png)
+在执行git commit时也会自动进行修复，如果代码规范未通过则会commit失败
