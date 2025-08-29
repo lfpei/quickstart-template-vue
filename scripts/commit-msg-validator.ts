@@ -12,17 +12,17 @@ import process from 'process';
 import { colorize } from './utils';
 // 提交类型说明
 const COMMIT_TYPES = {
-  feat: '🚀 新增功能',
-  fix: '🐛 修复缺陷',
-  docs: '📚 文档变更',
-  style: '🎨 对代码的格式化改动，代码逻辑并未产生任何变化(例如代码缩进，分号的移除和添加)',
-  refactor: '♻️ 重构代码',
-  perf: '⚡️ 性能优化',
-  test: '✅ 测试相关',
-  build: '📦️ 构建流程、依赖变更',
-  ci: '🎡 CI 配置修改, 流水线相关脚本的改动',
-  chore: '🔨 项目工程方面的改动，代码逻辑并未产生任何变化',
-  revert: '⏪️ 回滚提交',
+  feat: '新增功能',
+  fix: '修复缺陷',
+  docs: '文档变更',
+  style: '对代码的格式化改动，代码逻辑并未产生任何变化(例如代码缩进，分号的移除和添加)',
+  refactor: '重构代码',
+  perf: '性能优化',
+  test: '测试相关',
+  build: '构建流程、依赖变更',
+  ci: 'CI 配置修改, 流水线相关脚本的改动',
+  chore: '项目工程方面的改动，代码逻辑并未产生任何变化',
+  revert: '回滚提交',
 };
 
 // 显示 commit 规范说明
@@ -143,7 +143,7 @@ async function main() {
       showCommitHelp();
 
       console.log('');
-      console.log(colorize.tip('💡 提示: 您可以使用 git commit --amend 来修改提交信息'));
+      console.log(colorize.tip('💡 提示: 建议使用pnpm commit 来提交信息'));
       console.log(colorize.dim(''.padEnd(50, '=')));
 
       process.exit(1);
