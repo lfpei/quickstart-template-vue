@@ -9,6 +9,7 @@
     "format": "prettier -c --write .",
     "lint:eslint": "eslint --fix --config ./eslint.config.ts  .",
     "commit": "cross-env NODE_OPTIONS='--experimental-transform-types --disable-warning ExperimentalWarning' czg",
+    "acm": "git add . && pnpm commit",
     "prepare": "husky",
     "preinstall": "npx only-allow pnpm"
   },
