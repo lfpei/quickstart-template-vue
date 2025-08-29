@@ -4,9 +4,9 @@
 
 ## 环境依赖
 
-> node >= 22.11.0
-> typescript >= 5
-> eslint >= 9
+> node >= 22.11.0 <br>
+> typescript >= 5 <br>
+> eslint >= 9 <br>
 
 # 快速开始
 
@@ -29,8 +29,6 @@
 
 # 注意事项
 
-代码未自动进行格式化时，关注下方格式化是否有相关报错
-
-![alt text](./docs/images/image-lint.png)
-
+代码未自动进行格式化时，关注下方格式化是否有相关报错<br>
+![alt text](./docs/images/image-lint.png) <br>
 在执行git commit时也会自动进行修复，如果代码规范未通过则会commit失败
