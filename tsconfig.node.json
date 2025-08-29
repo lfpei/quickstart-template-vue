@@ -6,5 +6,5 @@
     "composite": true,
     "noEmit": false
   },
-  "include": ["scripts/**/*", "eslint.config.ts"]
+  "include": ["scripts/**/*", "eslint.config.ts", "commitlint.config.ts"]
 }

@@ -45,4 +45,19 @@ export default [
     semi: true,
     braceStyle: '1tbs',
   }),
+  {
+    files: ['**/*.cts'],
+    languageOptions: {
+      parser: tseslint.parser,
+      parserOptions: {
+        project: ['./tsconfig.json', './tsconfig.node.json'],
+      },
+    },
+    plugins: {
+      import: ImportPlugin,
+    },
+    rules: {
+      ...rules,
+    },
+  },
 ];
