@@ -40,7 +40,7 @@
     "vue-eslint-parser": "^10.2.0"
   },
   "lint-staged": {
-    "!(*.{ts,js,vue,jsx,tsx})": [
+    "*": [
       "prettier --write --cache --ignore-unknown"
     ],
     "package/**/*.{ts,js,vue,jsx,tsx}": [
