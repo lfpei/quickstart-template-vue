@@ -44,13 +44,13 @@
       "prettier --write --cache --ignore-unknown"
     ],
     "package/**/*.{ts,js,vue,jsx,tsx}": [
-      "eslint --cache --fix"
+      "eslint --cache --fix --config ./eslint.config.ts"
     ],
     "project/**/*.{ts,js,vue,jsx,tsx}": [
-      "eslint --cache --fix"
+      "eslint --cache --fix --config ./eslint.config.ts"
     ],
     "scripts/**/*.{ts,js}": [
-      "eslint --cache --fix"
+      "eslint --cache --fix --config ./eslint.config.ts"
     ]
   },
   "dependencies": {
